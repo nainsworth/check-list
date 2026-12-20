@@ -83,3 +83,8 @@ body {
     }
   }
 }
+
+/* React mounts into #root; let its children lay out as if they were in <body> */
+#root {
+  display: contents;
+}
