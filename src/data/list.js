@@ -14,6 +14,12 @@ const listOBJ = {
       price: "$109.00",
       url: "https://www.bhphotovideo.com/c/product/1885424-REG/ubiquiti_networks_u7_lite_us_u7_lite_access_point.html/?ap=y&ap=y&smp=y&smp=y&store=420&lsft=BI%3A5451&gad_source=4&gad_campaignid=21413748443&gbraid=0AAAAAD7yMh2YNdDG6sZx4mo_7GvLyH735&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwLE_aXYmn-AtpEZsvxnWZS5Jr6RuRyiiQDggQAfaMt2OoO3AGfVS28aArXDEALw_wcB",
     },
+    {
+      name: "Ecotank Printer",
+      description: "",
+      price: "$229.99",
+      url: "https://link.amazon/B08zvifOn",
+    },
   ],
   tech: [
     {
