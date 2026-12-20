@@ -56,12 +56,12 @@ const listOBJ = {
       price: "$59.99",
       url: "https://link.amazon/B01OfGMDT",
     },
-    {
-      name: "Floor Mats",
-      description: "",
-      price: "$119.58",
-      url: "https://amzn.to/4aCf6Xg",
-    },
+    // {
+    //   name: "Floor Mats",
+    //   description: "",
+    //   price: "$119.58",
+    //   url: "https://amzn.to/4aCf6Xg",
+    // },
   ],
 };
 
