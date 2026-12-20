@@ -2,77 +2,76 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "./src/js/obj.js":
+/***/ "./src/js/obj.js"
 /*!***********************!*\
   !*** ./src/js/obj.js ***!
   \***********************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   listOBJ: () => (/* binding */ listOBJ)
 /* harmony export */ });
 var listOBJ = {
-  gym: [{
-    name: "OVR Velocity",
-    description: "",
-    price: "$249.00",
-    url: "https://ovrperformance.com/products/ovr-velocity"
-  }],
+  // gym: [
+  //   {
+  //     name: "OVR Velocity",
+  //     description: "",
+  //     price: "$249.00",
+  //     url: "https://ovrperformance.com/products/ovr-velocity",
+  //   },
+  // ],
   home: [{
-    name: "Cutting Board",
-    description: "17.3 x 11.4",
-    price: "$129.95",
-    url: "https://cutleryandmore.com/products/hasegawa-pro-pe-black-cutting-board-41611"
+    name: "Wireless Access Point",
+    description: "Free delivery before christmas!",
+    price: "$109.00",
+    url: "https://www.bhphotovideo.com/c/product/1885424-REG/ubiquiti_networks_u7_lite_us_u7_lite_access_point.html/?ap=y&ap=y&smp=y&smp=y&store=420&lsft=BI%3A5451&gad_source=4&gad_campaignid=21413748443&gbraid=0AAAAAD7yMh2YNdDG6sZx4mo_7GvLyH735&gclid=Cj0KCQiAlp7ZBhCRARIsANkTOwLE_aXYmn-AtpEZsvxnWZS5Jr6RuRyiiQDggQAfaMt2OoO3AGfVS28aArXDEALw_wcB"
   }],
   tech: [{
     name: "Amazon PLA Link",
     description: "Your choice of colors, Refills preferred",
-    price: "$14.99",
-    url: "https://amzn.to/4iDdRJz"
+    price: "$12.59",
+    url: "https://link.amazon/B02UCIHlH"
   }, {
     name: "Bambu PLA Link",
     description: "Your choice of colors, Refills preferred, Better discount with 4+ rolls",
     price: "$19.99",
     url: "https://us.store.bambulab.com/collections/bambu-lab-3d-printer-filament?from=home_web_top_navigation&Printer+Type=For+A1+Series"
+  }],
+  // tools: [
+  //   {
+  //     name: "Calipers",
+  //     description: "",
+  //     price: "$35.99",
+  //     url: "https://amzn.to/3MgcZyp",
+  //   },
+  // ],
+  automotive: [{
+    name: "Ratchet Straps",
+    description: "",
+    price: "$29.98",
+    url: "https://link.amazon/B00pfUwLk"
   }, {
-    name: "Tripod",
-    description: "Magnetic",
-    price: "$26.99",
-    url: "https://amzn.to/443Fiq0"
-  }, {
-    name: "Arduino",
+    name: "Ramps",
     description: "",
     price: "$59.99",
-    url: "https://amzn.to/48ysFED"
+    url: "https://link.amazon/B01OfGMDT"
   }, {
-    name: "Raspberry Pi 5",
-    description: "",
-    price: "$89.59",
-    url: "https://amzn.to/4q91Q1d"
-  }],
-  tools: [{
-    name: "Calipers",
-    description: "",
-    price: "$35.99",
-    url: "https://amzn.to/3MgcZyp"
-  }],
-  truck: [{
     name: "Floor Mats",
     description: "",
-    price: "$139.00",
+    price: "$119.58",
     url: "https://amzn.to/4aCf6Xg"
   }]
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./src/assets/styles/main.scss":
+/***/ "./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./src/assets/styles/main.scss"
 /*!******************************************************************************************************************!*\
   !*** ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./src/assets/styles/main.scss ***!
   \******************************************************************************************************************/
-/***/ ((module, __webpack_exports__, __webpack_require__) => {
+(module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
@@ -624,18 +623,18 @@ body .list-container .category-container .category-items a .item-price {
   justify-self: end;
   align-self: center;
   font-weight: 600;
-}`, "",{"version":3,"sources":["webpack://./src/assets/styles/_variables.scss","webpack://./src/assets/styles/_snow.scss","webpack://./src/assets/styles/main.scss"],"names":[],"mappings":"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","sourceRoot":""}]);
+}`, "",{"version":3,"sources":["webpack://./src/assets/styles/_variables.scss","webpack://./src/assets/styles/_snow.scss","webpack://./src/assets/styles/main.scss"],"names":[],"mappings":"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","sourcesContent":["@import url(\"https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap\");\n\n/* Primary Colors */\n$light-blue: #3783d0;\n$dark-gray: #5a5a5a;\n$light-gray: #7e7e7e;\n$white: #fff;\n$black: #000;\n\n/* Typography */\n$primary-font: \"Roboto\";\n$font-regular: 500;\n$font-semi-bold: 600;\n$font-bold: 800;\n$font-size: clamp(1.1rem, 3.5vw, 1.5rem);",".snow-container {\n  z-index: 1;\n  position: absolute;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background: linear-gradient(#123, #111);\n  opacity: 0;\n  animation: main-loadup 1s forwards linear, main-loadup-bg 10s forwards linear;\n  position: fixed;\n\n  @keyframes main-loadup {\n    from {\n      opacity: 1;\n    }\n\n    to {\n      opacity: 1;\n    }\n  }\n\n  @keyframes main-loadup-bg {\n    from {\n      background-size: 100% 100%;\n      background-position: 0% 0%;\n    }\n\n    to {\n      background-size: 400% 400%;\n      background-position: 0% 100%;\n    }\n  }\n\n  .initial-snow {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    overflow: hidden;\n  }\n\n  .initial-snow > * {\n    font-size: 50px;\n    color: white;\n    position: absolute;\n    top: -5vh;\n  }\n\n  @keyframes snowfall {\n    0% {\n      transform: translate3d(var(--left-ini), 0, 0);\n    }\n\n    100% {\n      transform: translate3d(var(--left-end), 110vh, 0);\n    }\n  }\n\n  .snow:nth-child(2n) {\n    filter: blur(1px);\n    font-size: 40px;\n  }\n\n  .snow:nth-child(6n) {\n    filter: blur(2px);\n    font-size: 30px;\n  }\n\n  .snow:nth-child(10n) {\n    filter: blur(5px);\n    font-size: 30px;\n  }\n\n  .snow:nth-child(1) {\n    --size: 0.8vw;\n    --left-ini: 0vw;\n    --left-end: -1vw;\n    left: 70vw;\n    animation: snowfall 9s linear infinite;\n    animation-delay: -1s;\n  }\n\n  .snow:nth-child(2) {\n    --size: 0.2vw;\n    --left-ini: -7vw;\n    --left-end: 10vw;\n    left: 65vw;\n    animation: snowfall 15s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(3) {\n    --size: 1vw;\n    --left-ini: 6vw;\n    --left-end: 6vw;\n    left: 1vw;\n    animation: snowfall 9s linear infinite;\n    animation-delay: -7s;\n  }\n\n  .snow:nth-child(4) {\n    --size: 0.2vw;\n    --left-ini: -3vw;\n    --left-end: 9vw;\n    left: 88vw;\n    animation: snowfall 14s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(5) {\n    --size: 0.4vw;\n    --left-ini: -2vw;\n    --left-end: -9vw;\n    left: 74vw;\n    animation: snowfall 6s linear infinite;\n    animation-delay: -4s;\n  }\n\n  .snow:nth-child(6) {\n    --size: 0.2vw;\n    --left-ini: 5vw;\n    --left-end: 1vw;\n    left: 35vw;\n    animation: snowfall 6s linear infinite;\n    animation-delay: -7s;\n  }\n\n  .snow:nth-child(7) {\n    --size: 0.4vw;\n    --left-ini: -2vw;\n    --left-end: -1vw;\n    left: 27vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(8) {\n    --size: 1vw;\n    --left-ini: -9vw;\n    --left-end: -2vw;\n    left: 69vw;\n    animation: snowfall 8s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(9) {\n    --size: 0.2vw;\n    --left-ini: -1vw;\n    --left-end: -5vw;\n    left: 84vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(10) {\n    --size: 0.2vw;\n    --left-ini: 7vw;\n    --left-end: -9vw;\n    left: 82vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -3s;\n  }\n\n  .snow:nth-child(11) {\n    --size: 0.6vw;\n    --left-ini: -2vw;\n    --left-end: -1vw;\n    left: 48vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -1s;\n  }\n\n  .snow:nth-child(12) {\n    --size: 0.2vw;\n    --left-ini: 5vw;\n    --left-end: 6vw;\n    left: 39vw;\n    animation: snowfall 15s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(13) {\n    --size: 0.2vw;\n    --left-ini: 6vw;\n    --left-end: 5vw;\n    left: 3vw;\n    animation: snowfall 9s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(14) {\n    --size: 0.8vw;\n    --left-ini: -5vw;\n    --left-end: -2vw;\n    left: 49vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(15) {\n    --size: 0.6vw;\n    --left-ini: 10vw;\n    --left-end: 4vw;\n    left: 77vw;\n    animation: snowfall 7s linear infinite;\n    animation-delay: -4s;\n  }\n\n  .snow:nth-child(16) {\n    --size: 0.8vw;\n    --left-ini: -3vw;\n    --left-end: 1vw;\n    left: 86vw;\n    animation: snowfall 14s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(17) {\n    --size: 1vw;\n    --left-ini: 6vw;\n    --left-end: -7vw;\n    left: 18vw;\n    animation: snowfall 9s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(18) {\n    --size: 1vw;\n    --left-ini: -9vw;\n    --left-end: 4vw;\n    left: 64vw;\n    animation: snowfall 13s linear infinite;\n    animation-delay: -7s;\n  }\n\n  .snow:nth-child(19) {\n    --size: 1vw;\n    --left-ini: 2vw;\n    --left-end: -7vw;\n    left: 52vw;\n    animation: snowfall 15s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(20) {\n    --size: 0.4vw;\n    --left-ini: 0vw;\n    --left-end: 8vw;\n    left: 5vw;\n    animation: snowfall 8s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(21) {\n    --size: 0.6vw;\n    --left-ini: -9vw;\n    --left-end: -2vw;\n    left: 10vw;\n    animation: snowfall 12s linear infinite;\n    animation-delay: -3s;\n  }\n\n  .snow:nth-child(22) {\n    --size: 0.8vw;\n    --left-ini: -3vw;\n    --left-end: -8vw;\n    left: 54vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(23) {\n    --size: 0.6vw;\n    --left-ini: -7vw;\n    --left-end: -8vw;\n    left: 20vw;\n    animation: snowfall 6s linear infinite;\n    animation-delay: -3s;\n  }\n\n  .snow:nth-child(24) {\n    --size: 0.4vw;\n    --left-ini: 10vw;\n    --left-end: -4vw;\n    left: 68vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -8s;\n  }\n\n  .snow:nth-child(25) {\n    --size: 1vw;\n    --left-ini: 3vw;\n    --left-end: 5vw;\n    left: 90vw;\n    animation: snowfall 7s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(26) {\n    --size: 1vw;\n    --left-ini: -7vw;\n    --left-end: 5vw;\n    left: 71vw;\n    animation: snowfall 13s linear infinite;\n    animation-delay: -2s;\n  }\n\n  .snow:nth-child(27) {\n    --size: 0.6vw;\n    --left-ini: 9vw;\n    --left-end: 4vw;\n    left: 2vw;\n    animation: snowfall 15s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(28) {\n    --size: 1vw;\n    --left-ini: -5vw;\n    --left-end: 3vw;\n    left: 23vw;\n    animation: snowfall 12s linear infinite;\n    animation-delay: -1s;\n  }\n\n  .snow:nth-child(29) {\n    --size: 0.4vw;\n    --left-ini: -2vw;\n    --left-end: -1vw;\n    left: 39vw;\n    animation: snowfall 14s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(30) {\n    --size: 0.6vw;\n    --left-ini: -9vw;\n    --left-end: -5vw;\n    left: 76vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(31) {\n    --size: 0.4vw;\n    --left-ini: -5vw;\n    --left-end: 3vw;\n    left: 14vw;\n    animation: snowfall 8s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(32) {\n    --size: 0.2vw;\n    --left-ini: 5vw;\n    --left-end: -1vw;\n    left: 86vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(33) {\n    --size: 0.4vw;\n    --left-ini: -3vw;\n    --left-end: 10vw;\n    left: 66vw;\n    animation: snowfall 6s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(34) {\n    --size: 1vw;\n    --left-ini: -3vw;\n    --left-end: 6vw;\n    left: 75vw;\n    animation: snowfall 14s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(35) {\n    --size: 1vw;\n    --left-ini: -6vw;\n    --left-end: 7vw;\n    left: 22vw;\n    animation: snowfall 7s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(36) {\n    --size: 1vw;\n    --left-ini: 3vw;\n    --left-end: 4vw;\n    left: 10vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -10s;\n  }\n\n  .snow:nth-child(37) {\n    --size: 0.6vw;\n    --left-ini: 2vw;\n    --left-end: 10vw;\n    left: 95vw;\n    animation: snowfall 13s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(38) {\n    --size: 0.8vw;\n    --left-ini: 5vw;\n    --left-end: 8vw;\n    left: 34vw;\n    animation: snowfall 9s linear infinite;\n    animation-delay: -10s;\n  }\n\n  .snow:nth-child(39) {\n    --size: 0.8vw;\n    --left-ini: 4vw;\n    --left-end: 0vw;\n    left: 80vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -2s;\n  }\n\n  .snow:nth-child(40) {\n    --size: 0.8vw;\n    --left-ini: 1vw;\n    --left-end: -7vw;\n    left: 45vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -4s;\n  }\n\n  .snow:nth-child(41) {\n    --size: 0.2vw;\n    --left-ini: 9vw;\n    --left-end: 10vw;\n    left: 82vw;\n    animation: snowfall 8s linear infinite;\n    animation-delay: -2s;\n  }\n\n  .snow:nth-child(42) {\n    --size: 1vw;\n    --left-ini: 9vw;\n    --left-end: -9vw;\n    left: 22vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(43) {\n    --size: 0.6vw;\n    --left-ini: 5vw;\n    --left-end: 8vw;\n    left: 66vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -1s;\n  }\n\n  .snow:nth-child(44) {\n    --size: 0.6vw;\n    --left-ini: -5vw;\n    --left-end: -2vw;\n    left: 75vw;\n    animation: snowfall 12s linear infinite;\n    animation-delay: -4s;\n  }\n\n  .snow:nth-child(45) {\n    --size: 0.2vw;\n    --left-ini: 0vw;\n    --left-end: 3vw;\n    left: 2vw;\n    animation: snowfall 7s linear infinite;\n    animation-delay: -5s;\n  }\n\n  .snow:nth-child(46) {\n    --size: 0.2vw;\n    --left-ini: 8vw;\n    --left-end: -3vw;\n    left: 94vw;\n    animation: snowfall 8s linear infinite;\n    animation-delay: -9s;\n  }\n\n  .snow:nth-child(47) {\n    --size: 0.6vw;\n    --left-ini: -6vw;\n    --left-end: -9vw;\n    left: 95vw;\n    animation: snowfall 11s linear infinite;\n    animation-delay: -4s;\n  }\n\n  .snow:nth-child(48) {\n    --size: 0.2vw;\n    --left-ini: -5vw;\n    --left-end: 6vw;\n    left: 34vw;\n    animation: snowfall 10s linear infinite;\n    animation-delay: -6s;\n  }\n\n  .snow:nth-child(49) {\n    --size: 0.8vw;\n    --left-ini: 4vw;\n    --left-end: 8vw;\n    left: 22vw;\n    animation: snowfall 12s linear infinite;\n    animation-delay: -10s;\n  }\n\n  .snow:nth-child(50) {\n    --size: 0.2vw;\n    --left-ini: -4vw;\n    --left-end: 4vw;\n    left: 100vw;\n    animation: snowfall 14s linear infinite;\n    animation-delay: -9s;\n  }\n}\n","@use \"variables\" as *;\n@use \"snow\";\n\n*,\n*::before,\n*::after {\n  margin: 0;\n  padding: 0;\n  box-sizing: border-box;\n  font-family: $primary-font;\n}\n\n/* General Styling */\nhtml {\n  height: 100%;\n  width: 100%;\n}\n\nbody {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  min-height: 100vh;\n  font-size: $font-size;\n\n  .list-container {\n    z-index: 2;\n    background-color: rgba($white, 0.8);\n    padding: 1.5em;\n    border-radius: 8px;\n    margin: 1em;\n\n    h1 {\n      text-align: center;\n    }\n\n    .category-container {\n      border-bottom: 1px solid $light-gray;\n      padding: 1em 0;\n\n      &:last-child {\n        border: none;\n      }\n\n      .category-items {\n        padding: 0.3em;\n        padding-bottom: 0;\n\n        a {\n          text-decoration: none;\n          color: $black;\n          border-bottom: 1px solid $light-blue;\n          display: grid;\n          grid-template-columns: repeat(2, auto);\n          gap: 0.4em;\n          flex: 1 1 0;\n          padding: 0.5em;\n\n          &:hover,\n          &:active,\n          &:focus {\n            background-color: rgba(0, 0, 0, 0.1);\n            border-radius: 8px;\n          }\n\n          &:last-child {\n            border: none;\n          }\n\n          .item-desc {\n            font-size: 0.6em;\n            color: $dark-gray;\n          }\n\n          .item-price {\n            grid-area: 1 / 2 / 3 / 3;\n            justify-self: end;\n            align-self: center;\n            font-weight: $font-semi-bold;\n          }\n        }\n      }\n    }\n  }\n}\n"],"sourceRoot":""}]);
 // Exports
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
 
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/css-loader/dist/runtime/api.js":
+/***/ "./node_modules/css-loader/dist/runtime/api.js"
 /*!*****************************************************!*\
   !*** ./node_modules/css-loader/dist/runtime/api.js ***!
   \*****************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -723,13 +722,13 @@ module.exports = function (cssWithMappingToString) {
   return list;
 };
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/css-loader/dist/runtime/sourceMaps.js":
+/***/ "./node_modules/css-loader/dist/runtime/sourceMaps.js"
 /*!************************************************************!*\
   !*** ./node_modules/css-loader/dist/runtime/sourceMaps.js ***!
   \************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -748,13 +747,13 @@ module.exports = function (item) {
   return [content].join("\n");
 };
 
-/***/ }),
+/***/ },
 
-/***/ "./src/assets/styles/main.scss":
+/***/ "./src/assets/styles/main.scss"
 /*!*************************************!*\
   !*** ./src/assets/styles/main.scss ***!
   \*************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
@@ -800,13 +799,13 @@ var update = _node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js
        /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_node_modules_css_loader_dist_cjs_js_node_modules_sass_loader_dist_cjs_js_main_scss__WEBPACK_IMPORTED_MODULE_6__["default"] && _node_modules_css_loader_dist_cjs_js_node_modules_sass_loader_dist_cjs_js_main_scss__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _node_modules_css_loader_dist_cjs_js_node_modules_sass_loader_dist_cjs_js_main_scss__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
 
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js":
+/***/ "./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js"
 /*!****************************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js ***!
   \****************************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -893,13 +892,13 @@ module.exports = function (list, options) {
   };
 };
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/insertBySelector.js":
+/***/ "./node_modules/style-loader/dist/runtime/insertBySelector.js"
 /*!********************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/insertBySelector.js ***!
   \********************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -936,13 +935,13 @@ function insertBySelector(insert, style) {
 }
 module.exports = insertBySelector;
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/insertStyleElement.js":
+/***/ "./node_modules/style-loader/dist/runtime/insertStyleElement.js"
 /*!**********************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/insertStyleElement.js ***!
   \**********************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -955,13 +954,13 @@ function insertStyleElement(options) {
 }
 module.exports = insertStyleElement;
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js":
+/***/ "./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js"
 /*!**********************************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js ***!
   \**********************************************************************************/
-/***/ ((module, __unused_webpack_exports, __webpack_require__) => {
+(module, __unused_webpack_exports, __webpack_require__) {
 
 
 
@@ -974,13 +973,13 @@ function setAttributesWithoutAttributes(styleElement) {
 }
 module.exports = setAttributesWithoutAttributes;
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/styleDomAPI.js":
+/***/ "./node_modules/style-loader/dist/runtime/styleDomAPI.js"
 /*!***************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/styleDomAPI.js ***!
   \***************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -1044,13 +1043,13 @@ function domAPI(options) {
 }
 module.exports = domAPI;
 
-/***/ }),
+/***/ },
 
-/***/ "./node_modules/style-loader/dist/runtime/styleTagTransform.js":
+/***/ "./node_modules/style-loader/dist/runtime/styleTagTransform.js"
 /*!*********************************************************************!*\
   !*** ./node_modules/style-loader/dist/runtime/styleTagTransform.js ***!
   \*********************************************************************/
-/***/ ((module) => {
+(module) {
 
 
 
@@ -1067,7 +1066,7 @@ function styleTagTransform(css, styleElement) {
 }
 module.exports = styleTagTransform;
 
-/***/ })
+/***/ }
 
 /******/ 	});
 /************************************************************************/
@@ -1089,6 +1088,12 @@ module.exports = styleTagTransform;
 /******/ 		};
 /******/ 	
 /******/ 		// Execute the module function
+/******/ 		if (!(moduleId in __webpack_modules__)) {
+/******/ 			delete __webpack_module_cache__[moduleId];
+/******/ 			var e = new Error("Cannot find module '" + moduleId + "'");
+/******/ 			e.code = 'MODULE_NOT_FOUND';
+/******/ 			throw e;
+/******/ 		}
 /******/ 		__webpack_modules__[moduleId](module, module.exports, __webpack_require__);
 /******/ 	
 /******/ 		// Return the exports of the module
@@ -1097,52 +1102,37 @@ module.exports = styleTagTransform;
 /******/ 	
 /************************************************************************/
 /******/ 	/* webpack/runtime/compat get default export */
-/******/ 	(() => {
-/******/ 		// getDefaultExport function for compatibility with non-harmony modules
-/******/ 		__webpack_require__.n = (module) => {
-/******/ 			var getter = module && module.__esModule ?
-/******/ 				() => (module['default']) :
-/******/ 				() => (module);
-/******/ 			__webpack_require__.d(getter, { a: getter });
-/******/ 			return getter;
-/******/ 		};
-/******/ 	})();
+/******/ 	// getDefaultExport function for compatibility with non-harmony modules
+/******/ 	__webpack_require__.n = (module) => {
+/******/ 		var getter = module && module.__esModule ?
+/******/ 			() => (module['default']) :
+/******/ 			() => (module);
+/******/ 		__webpack_require__.d(getter, { a: getter });
+/******/ 		return getter;
+/******/ 	};
 /******/ 	
 /******/ 	/* webpack/runtime/define property getters */
-/******/ 	(() => {
-/******/ 		// define getter functions for harmony exports
-/******/ 		__webpack_require__.d = (exports, definition) => {
-/******/ 			for(var key in definition) {
-/******/ 				if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
-/******/ 					Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
-/******/ 				}
+/******/ 	// define getter/value functions for harmony exports
+/******/ 	__webpack_require__.d = (exports, definition) => {
+/******/ 		for(var key in definition) {
+/******/ 			if(__webpack_require__.o(definition, key) && !__webpack_require__.o(exports, key)) {
+/******/ 				Object.defineProperty(exports, key, { enumerable: true, get: definition[key] });
 /******/ 			}
-/******/ 		};
-/******/ 	})();
+/******/ 		}
+/******/ 	};
 /******/ 	
 /******/ 	/* webpack/runtime/hasOwnProperty shorthand */
-/******/ 	(() => {
-/******/ 		__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop))
-/******/ 	})();
+/******/ 	__webpack_require__.o = (obj, prop) => (Object.prototype.hasOwnProperty.call(obj, prop));
 /******/ 	
 /******/ 	/* webpack/runtime/make namespace object */
-/******/ 	(() => {
-/******/ 		// define __esModule on exports
-/******/ 		__webpack_require__.r = (exports) => {
-/******/ 			if(typeof Symbol !== 'undefined' && Symbol.toStringTag) {
-/******/ 				Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
-/******/ 			}
-/******/ 			Object.defineProperty(exports, '__esModule', { value: true });
-/******/ 		};
-/******/ 	})();
+/******/ 	// define __esModule on exports
+/******/ 	__webpack_require__.r = (exports) => (Object.defineProperties(exports, { [Symbol.toStringTag]: { value: 'Module' }, __esModule: { value: true } }));
 /******/ 	
 /******/ 	/* webpack/runtime/nonce */
-/******/ 	(() => {
-/******/ 		__webpack_require__.nc = undefined;
-/******/ 	})();
+/******/ 	__webpack_require__.nc = undefined;
 /******/ 	
 /************************************************************************/
-var __webpack_exports__ = {};
+let __webpack_exports__ = {};
 // This entry needs to be wrapped in an IIFE because it needs to be isolated against other modules in the chunk.
 (() => {
 /*!*************************!*\
